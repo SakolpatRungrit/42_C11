@@ -1,16 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_advance_sort_string_tab.c                       :+:      :+:    :+:   */
+/*   ft_advanced_sort_string_tab.c                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: sakrungr <sakrungr@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 21:38:14 by sakrungr          #+#    #+#             */
-/*   Updated: 2026/12/02 21:39:07 by sakrungr         ###   ########.fr       */
+/*   Updated: 2026/12/03 00:52:05 by sakrungr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_sort_string_tab(char **tab, int (*cmp)(char *, char *))
+void	ft_advanced_sort_string_tab(char **tab, int (*cmp)(char *, char *))
 {
 	int		i;
 	int		end;
@@ -23,7 +23,7 @@ void	ft_sort_string_tab(char **tab, int (*cmp)(char *, char *))
 		i = -1;
 		while (tab[++i + 1])
 		{
-			if (*cmp(tab[i], tab[i + 1]) > 0)
+			if (cmp(tab[i], tab[i + 1]) > 0)
 			{
 				end = 0;
 				tmp = tab[i];
