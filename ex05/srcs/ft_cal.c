@@ -6,7 +6,7 @@
 /*   By: sakrungr <sakrungr@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 15:19:14 by sakrungr          #+#    #+#             */
-/*   Updated: 2026/12/01 15:20:38 by sakrungr         ###   ########.fr       */
+/*   Updated: 2026/12/02 20:37:31 by sakrungr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,4 +30,9 @@ int	div(int x, int y)
 int	mod(int x, int y)
 {
 	return (x % y);
+}
+
+int	mul(int x, int y)
+{
+	return (x * y);
 }
